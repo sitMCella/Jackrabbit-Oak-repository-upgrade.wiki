@@ -2,7 +2,7 @@ The second version of the Command Line Interface application works on the second
 
 ## Repository
 
-The second Jackrabbit Oak repository configuration file is located in "repository-second-version/src/main.resources/cnd.config".
+The Jackrabbit Oak repository configuration file is located in "repository-second-version/src/main.resources/cnd.config".
 
 ## Configuration
 

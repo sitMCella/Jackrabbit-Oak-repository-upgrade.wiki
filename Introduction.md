@@ -33,3 +33,5 @@ The following project creates a Jackrabbit Oak repository of type Oak Segment Ta
 The repository contains custom node types.
 
 The two versions of the Command Line applications use the same Jackrabbit Oak version.
+
+The repositories contain a versionable node "app:file" with a version-related mixin "app:versionInfo".

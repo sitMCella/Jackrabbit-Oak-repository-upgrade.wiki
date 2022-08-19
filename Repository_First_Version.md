@@ -2,7 +2,7 @@ The first version of the Command Line Interface application works on the first v
 
 ## Repository
 
-The first Jackrabbit Oak repository configuration file is located in "repository-first-version/src/main.resources/cnd.config".
+The Jackrabbit Oak repository configuration file is located in "repository-first-version/src/main.resources/cnd.config".
 
 ## Configuration
 
