@@ -102,7 +102,7 @@ Hidden: false
 
 The following is the example content of a Folder Node.
 
-> ![Folder](https://github.com/sitMCella/learn-tool/wiki/images/folder_v1.png)
+> ![Folder](https://github.com/sitMCella/Jackrabbit-Oak-repository-upgrade/wiki/images/folder_v1.png)
 
 ### Create File
 
@@ -129,7 +129,7 @@ File Path: /path/to/43926296.rtf
 
 The following is the example content of a File Node.
 
-> ![File](https://github.com/sitMCella/learn-tool/wiki/images/file_v1.png)
+> ![File](https://github.com/sitMCella/Jackrabbit-Oak-repository-upgrade/wiki/images/file_v1.png)
 
 ### Create File Version
 
@@ -155,4 +155,4 @@ Description: parachute v1
 
 The following is the example content of a File Version Node.
 
-> ![File Version](https://github.com/sitMCella/learn-tool/wiki/images/file_version_v1.png)
+> ![File Version](https://github.com/sitMCella/Jackrabbit-Oak-repository-upgrade/wiki/images/file_version_v1.png)
